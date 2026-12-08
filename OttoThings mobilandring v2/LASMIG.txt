@@ -1,0 +1,15 @@
+OttoThings - mobiländring, version 2
+
+Vad den gör (bara på skärmar upp till 700 px, datorversionen påverkas inte):
+- Alla flikar, även landningssidan, går bara att scrolla uppåt och nedåt. Sidledsscroll och sidledssvep är avstängda.
+- Karusellen "De senaste släppen" på Hem blir ett rutnät med två kolumner.
+- Bildspelet på produktkorten kan inte svepas i sidled (pilarna fungerar).
+- Huvudflikarna (Hem, Produkter, Om oss, Kontakta oss) ligger som en fast flikrad längst ner.
+
+Så här lägger du in den:
+1. Öppna index.html.
+2. Har du redan klistrat in version 1 av mobil-andring.css: ta bort den först.
+3. Klistra in hela innehållet i mobil-andring.css sist i <style>-blocket, precis före </style>.
+4. Spara. Inga andra filer behöver ändras.
+
+Har menyn en annan mängd flikar? Ändra repeat(4,1fr) till antalet flikar.

@@ -1,0 +1,22 @@
+/* Endast mobil: ingen sidledsscroll, huvudflikarna som tabbar längst ner */
+@media(max-width:700px){
+  html,body{max-width:100%;overflow-x:hidden;overscroll-behavior-x:none}
+  body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
+  header.site{backdrop-filter:none;background:var(--bg)}
+  .bar{min-height:52px;padding:14px 0}
+  .bar nav{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:repeat(4,1fr);gap:0;padding:0 0 env(safe-area-inset-bottom);background:var(--bg);border-top:1px solid var(--line);font-size:.74rem}
+  .bar nav a{text-align:center;padding:18px 2px;border:0;border-top:3px solid transparent;letter-spacing:.02em}
+  .bar nav a.on{border-top-color:var(--ink);font-weight:700}
+  .scroller{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;overflow:visible;touch-action:pan-y}
+  .scroller .card{flex:none}
+  .car-wrap .arrow,.dots{display:none}
+  .track{overflow-x:hidden;touch-action:pan-y}
+  .thumbs{flex-wrap:wrap}
+  /* Landningssidan och övriga flikar: samma vertikala scroll, inget sidled */
+  html,body,main,.wrap{touch-action:pan-y pinch-zoom}
+  main,.wrap{overflow-x:clip;max-width:100%}
+  .scroller{scroll-snap-type:none}
+  .scroller,.track{touch-action:pan-y pinch-zoom}
+  .scroller .card,.grid .card{min-width:0;max-width:100%}
+  .hero,.editorial,.sec-head,.car-wrap{max-width:100%;min-width:0}
+}
