@@ -1,0 +1,15 @@
+/* Hem mobil: bilder i samma format som övriga, fast i sidled */
+@media(max-width:800px){
+  .hero .main,.hero .side,.editorial .ph{aspect-ratio:3/4;min-height:0;height:auto}
+  .hero .ph,.editorial .ph{background-position:center!important}
+  .hero>div,.editorial>*{width:100%;min-width:0}
+}
+@media(max-width:700px){
+  html,body{width:100%;max-width:100%;overflow-x:hidden;overflow-x:clip;overscroll-behavior-x:none;touch-action:pan-y;position:relative}
+  body *{max-width:100%}
+  main,.wrap,section,.hero,.intro,.grid,.editorial,.sec-head,.car-wrap,.about,.contact,.pdp,footer{max-width:100%;overflow-x:clip;touch-action:pan-y}
+  .scroller{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;overflow:visible;scroll-snap-type:none;touch-action:pan-y}
+  .scroller .card{flex:none;min-width:0}
+  .car-wrap .arrow,.dots{display:none}
+  .track{overflow-x:hidden;scroll-snap-type:none;touch-action:pan-y}
+}
