@@ -1,0 +1,22 @@
+@media(max-width:700px){
+  html,body{
+    width:100%;
+    max-width:100%;
+    overflow-x:hidden;
+    overflow-x:clip;
+    overscroll-behavior-x:none;
+    touch-action:pan-y;
+    position:relative;
+  }
+  body *{max-width:100%}
+  main,.wrap,section,.hero,.intro,.grid,.editorial,.sec-head,.car-wrap,.about,.contact,.pdp,footer{
+    max-width:100%;
+    overflow-x:clip;
+    touch-action:pan-y;
+  }
+  .scroller,.track{
+    overflow-x:hidden;
+    scroll-snap-type:none;
+    touch-action:pan-y;
+  }
+}
